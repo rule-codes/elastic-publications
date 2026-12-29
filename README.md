@@ -1,10 +1,12 @@
 # elastic-publications
 
+Not affiliated with or endorsed by Elastic.
+
 The namespace Elastic, for the packages of Elastic's publications.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
@@ -22,3 +24,9 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - tvOS 27
 - watchOS 27
 - visionOS 27
+
+## Interface
+
+### Elastic
+
+- `Elastic` (enum)
